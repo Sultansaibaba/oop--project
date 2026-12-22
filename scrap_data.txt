@@ -1,0 +1,3 @@
+Old mobile,90.0,120.0,50
+Nokia mobile,50.0,75.0,100
+Hardware disk,30.0,49.0,100
